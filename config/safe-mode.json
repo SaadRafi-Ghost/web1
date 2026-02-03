@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "reason": "",
+  "lastKnownGoodSnapshot": "",
+  "fallbackMode": "static",
+  "cacheTTLSeconds": 86400
+}
